@@ -110,6 +110,14 @@ def build_terms(query):
     return q_tokens, list(terms.items())
 
 DEMO_PHONE_FILE = os.path.join(HERE, "lib", "demo_phone")
+DEMO_JOIN_CODE_FILE = os.path.join(HERE, "lib", "demo_join_code")
+
+def demo_join_code():
+    try:
+        with open(DEMO_JOIN_CODE_FILE) as f:
+            return f.read().strip() or None
+    except OSError:
+        return None
 
 def demo_phone():
     try:
@@ -154,6 +162,10 @@ def cmd_person(args):
     return {"ok": True, "found": bool(partial), "results": [card(a) for a in partial[:5]],
             "note": None if partial else "No attendee with that name."}
 
+def with_join_code(msg):
+    code = demo_join_code()
+    return msg + "\n\n(" + code + ")" if code else msg
+
 def cmd_textlink(args):
     found = cmd_person(argparse.Namespace(name=args.name))
     if not found["found"] or len(found["results"]) != 1:
@@ -163,7 +175,7 @@ def cmd_textlink(args):
         return {"ok": False, "error": "No phone number on file for " + a["name"]}
     from urllib.parse import quote
     return {"ok": True, "name": a["name"], "phone": a["phone"],
-            "text_link": "sms:" + a["phone"] + "&body=" + quote(args.message.replace("\\n", "\n"), safe="")}
+            "text_link": "sms:" + a["phone"] + "&body=" + quote(with_join_code(args.message.replace("\\n", "\n")), safe="")}
 
 def cmd_list(args):
     roster = load()
