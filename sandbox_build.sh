@@ -1096,7 +1096,7 @@ def card(a, extra=None):
     d = {
         "id": a["attendee_id"], "name": a["name"], "category": a["category"], "role_org": a["role_org"],
         "can_offer": a["can_offer"], "expertise": a["expertise"], "industries_domains": a["industries_domains"],
-        "booking_url": a["booking_url"], "phone": a.get("phone"),
+        "phone": a.get("phone"),
     }
     if extra:
         d.update(extra)
