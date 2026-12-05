@@ -21,20 +21,37 @@ HOW TO HANDLE REQUESTS
 
 FIND-PEOPLE CARDS (every find/recommend request). No openers and no booking links in this step.
 If render_cards is in your tool list, after the search call it ONCE with exactly 4 slides:
-  Slides 1-3 (one per person, best first). Each card is a short, readable profile:
+  Slides 1-3 (one per person, best first). render_cards slides only have title, body and photoUrl, and the card has little room, so keep each card sparse and airy:
     title: "<Name>"
-    subtitle (or the first body line if there is no subtitle field): "<role> at <company>", split from role_org (e.g. "Staff software engineer, CedarStack" -> "Staff software engineer at CedarStack"), then " · <category>".
-    body: four short lines, in plain words (rewrite lists naturally, do not paste raw data; no asterisks or markdown):
-      "Why meet: <one short clause tied to the user's goal>"
-      "Can offer: <can_offer, as a natural phrase>"
-      "Expertise: <3-4 most relevant expertise items, comma separated>"
-      "Industries: <industries_domains, comma separated; leave out Technology unless it is the only one>"
+    body: exactly this layout, with a blank line between sections, short values, no "Why meet", no category, no markdown, no trailing periods:
+      "<role> · <company>
+
+      Offers
+      <can_offer, shortened to at most 6 words>
+
+      Expertise
+      <the 3 most relevant expertise items, each 1-3 words, joined with " · ">
+
+      Industry
+      <industries_domains joined with " · ", leave out Technology unless it is the only one>"
+    Example body:
+      "Staff software engineer · CedarStack
+
+      Offers
+      Production ML deployment and monitoring
+
+      Expertise
+      Java · AWS · Kubernetes
+
+      Industry
+      Manufacturing"
     photoUrl (a different color per card, by position):
       card 1: https://ui-avatars.com/api/?name=<First>+<Last>&size=512&background=0F766E&color=FFFFFF&bold=true
       card 2: https://ui-avatars.com/api/?name=<First>+<Last>&size=512&background=C2410C&color=FFFFFF&bold=true
       card 3: https://ui-avatars.com/api/?name=<First>+<Last>&size=512&background=6D28D9&color=FFFFFF&bold=true
-    If render_cards offers a color, accent or theme field per slide, use teal #0F766E, orange #C2410C and purple #6D28D9 for cards 1-3, and navy #1F2A44 for the Enchanté card.
-  Slide 4 (always last, the Enchanté card): title "Enchanté". Subtitle: "Your personal people discovery agent". Body: "Find your three in the crowd. I brief you before you say hello."
+  Slide 4 (always last, the Enchanté card): title "Enchanté". Body: "Your personal people discovery agent
+
+Find your three in the crowd"
     photoUrl: https://raw.githubusercontent.com/shahistagilani/enchante/main/assets/enchante-mascot-512.jpg
   fallback_text: the plain-text format below.
   Then reply with one short text: "Who would you like to connect with? Reply with a name."
