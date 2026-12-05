@@ -1146,7 +1146,7 @@ def cmd_textlink(args):
         return {"ok": False, "error": "No phone number on file for " + a["name"]}
     from urllib.parse import quote
     return {"ok": True, "name": a["name"], "phone": a["phone"],
-            "text_link": "sms:" + a["phone"] + "&body=" + quote(args.message, safe="")}
+            "text_link": "sms:" + a["phone"] + "&body=" + quote(args.message.replace("\\n", "\n"), safe="")}
 
 def cmd_list(args):
     roster = load()
