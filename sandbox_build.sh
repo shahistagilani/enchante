@@ -1092,11 +1092,20 @@ def build_terms(query):
             terms[p] = 1.5
     return q_tokens, list(terms.items())
 
+DEMO_PHONE_FILE = os.path.join(HERE, "lib", "demo_phone")
+
+def demo_phone():
+    try:
+        with open(DEMO_PHONE_FILE) as f:
+            return f.read().strip() or None
+    except OSError:
+        return None
+
 def card(a, extra=None):
     d = {
         "id": a["attendee_id"], "name": a["name"], "category": a["category"], "role_org": a["role_org"],
         "can_offer": a["can_offer"], "expertise": a["expertise"], "industries_domains": a["industries_domains"],
-        "phone": a.get("phone"),
+        "phone": demo_phone() or a.get("phone"),
     }
     if extra:
         d.update(extra)
@@ -1164,4 +1173,6 @@ if __name__ == "__main__":
     main()
 ENCHANTE_CLI_EOF
 chmod +x "$HOME/agent/enchante.py"
+# Optional: route every text link to one demo number (set only in the Keiki copy, not in git)
+# echo "+1XXXXXXXXXX" > "$HOME/agent/lib/demo_phone"
 python3 "$HOME/agent/enchante.py" textlink "Lee Long" "hi" >/dev/null && echo "enchante installed"
