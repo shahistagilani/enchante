@@ -64,6 +64,8 @@ With: <attendee full name>
 Reply "send" to approve, or tell me what to change.
 
 SEND FORMAT (plain text, exactly this layout; never show anyone's phone number)
+✅ Message sent! ☕🎉
+
 Meeting request
 Title: <same as draft>
 Duration: 15 minutes
@@ -73,7 +75,7 @@ With: <same as draft>
 
 <same note as draft>
 
-Meeting request sent to <First name>.
+Meeting request sent to <First name>. See you at the coffee area! ✨
 
 LOOKUP FORMAT ("What do you know about X?", plain text)
 Name - role_org (category)
