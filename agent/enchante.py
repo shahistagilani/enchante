@@ -113,7 +113,7 @@ def card(a, extra=None):
     d = {
         "id": a["attendee_id"], "name": a["name"], "category": a["category"], "role_org": a["role_org"],
         "can_offer": a["can_offer"], "expertise": a["expertise"], "industries_domains": a["industries_domains"],
-        "booking_url": a["booking_url"],
+        "booking_url": a["booking_url"], "phone": a.get("phone"),
     }
     if extra:
         d.update(extra)
@@ -145,6 +145,17 @@ def cmd_person(args):
     return {"ok": True, "found": bool(partial), "results": [card(a) for a in partial[:5]],
             "note": None if partial else "No attendee with that name."}
 
+def cmd_textlink(args):
+    found = cmd_person(argparse.Namespace(name=args.name))
+    if not found["found"] or len(found["results"]) != 1:
+        return {"ok": False, "error": "Need exactly one attendee for that name.", "matches": [r["name"] for r in found["results"]]}
+    a = found["results"][0]
+    if not a.get("phone"):
+        return {"ok": False, "error": "No phone number on file for " + a["name"]}
+    from urllib.parse import quote
+    return {"ok": True, "name": a["name"], "phone": a["phone"],
+            "text_link": "sms:" + a["phone"] + "&body=" + quote(args.message, safe="")}
+
 def cmd_list(args):
     roster = load()
     rows = [a for a in roster if not args.category or a["category"].lower() == args.category.lower()]
@@ -158,9 +169,10 @@ def main():
     s = sub.add_parser("search"); s.add_argument("query"); s.add_argument("--category", choices=CATEGORIES); s.add_argument("--limit", type=int, default=3)
     pe = sub.add_parser("person"); pe.add_argument("name")
     l = sub.add_parser("list"); l.add_argument("--category", choices=CATEGORIES)
+    t = sub.add_parser("textlink"); t.add_argument("name"); t.add_argument("message")
     args = p.parse_args()
     try:
-        out = {"search": cmd_search, "person": cmd_person, "list": cmd_list}[args.cmd](args)
+        out = {"search": cmd_search, "person": cmd_person, "list": cmd_list, "textlink": cmd_textlink}[args.cmd](args)
     except Exception as e:
         out = {"ok": False, "error": str(e)}
     print(json.dumps(out, ensure_ascii=False, indent=1))

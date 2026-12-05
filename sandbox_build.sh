@@ -24,7 +24,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Manufacturing"
   ],
   "can_offer": "Production ML deployment and model monitoring",
-  "booking_url": "https://calendly.com/avery_chen/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/avery_chen/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550100"
  },
  {
   "attendee_id": "ATTENDEE-002",
@@ -42,7 +43,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Financial services"
   ],
   "can_offer": "Interview design for engineering teams",
-  "booking_url": "https://calendly.com/jordan_patel/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/jordan_patel/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550101"
  },
  {
   "attendee_id": "ATTENDEE-003",
@@ -60,7 +62,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Manufacturing"
   ],
   "can_offer": "Lessons from selling to enterprise customers",
-  "booking_url": "https://calendly.com/riley_nguyen/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/riley_nguyen/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550102"
  },
  {
   "attendee_id": "ATTENDEE-004",
@@ -78,7 +81,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "AI infrastructure"
   ],
   "can_offer": "Feedback on seed-stage fundraising narratives",
-  "booking_url": "https://calendly.com/morgan_kim/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/morgan_kim/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550103"
  },
  {
   "attendee_id": "ATTENDEE-005",
@@ -97,7 +101,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Financial services"
   ],
   "can_offer": "A short demo of developer observability tools",
-  "booking_url": "https://calendly.com/casey_singh/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/casey_singh/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550104"
  },
  {
   "attendee_id": "ATTENDEE-006",
@@ -118,7 +123,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Financial services"
   ],
   "can_offer": "Cloud architecture and platform reliability",
-  "booking_url": "https://calendly.com/taylor_park/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/taylor_park/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550105"
  },
  {
   "attendee_id": "ATTENDEE-007",
@@ -136,7 +142,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Manufacturing"
   ],
   "can_offer": "Hiring first technical leaders at startups",
-  "booking_url": "https://calendly.com/quinn_garcia/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/quinn_garcia/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550106"
  },
  {
   "attendee_id": "ATTENDEE-008",
@@ -154,7 +161,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Healthcare"
   ],
   "can_offer": "Early product discovery and customer interviews",
-  "booking_url": "https://calendly.com/cameron_reed/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/cameron_reed/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550107"
  },
  {
   "attendee_id": "ATTENDEE-009",
@@ -173,7 +181,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Developer tools"
   ],
   "can_offer": "Investor perspective on AI infrastructure",
-  "booking_url": "https://calendly.com/drew_shah/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/drew_shah/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550108"
  },
  {
   "attendee_id": "ATTENDEE-010",
@@ -192,7 +201,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Manufacturing"
   ],
   "can_offer": "Cloud spend visibility for small teams",
-  "booking_url": "https://calendly.com/reese_brooks/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/reese_brooks/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550109"
  },
  {
   "attendee_id": "ATTENDEE-011",
@@ -212,7 +222,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "E-commerce"
   ],
   "can_offer": "Application security reviews for early teams",
-  "booking_url": "https://calendly.com/parker_wong/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/parker_wong/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550110"
  },
  {
   "attendee_id": "ATTENDEE-012",
@@ -230,7 +241,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Telecommunications"
   ],
   "can_offer": "Recruiting strategy for hard-to-fill roles",
-  "booking_url": "https://calendly.com/rowan_diaz/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/rowan_diaz/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550111"
  },
  {
   "attendee_id": "ATTENDEE-013",
@@ -248,7 +260,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Financial services"
   ],
   "can_offer": "Building an AI product with a small team",
-  "booking_url": "https://calendly.com/skyler_morgan/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/skyler_morgan/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550112"
  },
  {
   "attendee_id": "ATTENDEE-014",
@@ -266,7 +279,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Climate technology"
   ],
   "can_offer": "Introductions to early-stage founder communities",
-  "booking_url": "https://calendly.com/emerson_bennett/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/emerson_bennett/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550113"
  },
  {
   "attendee_id": "ATTENDEE-015",
@@ -284,7 +298,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Healthcare"
   ],
   "can_offer": "Security automation for product teams",
-  "booking_url": "https://calendly.com/finley_kaur/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/finley_kaur/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550114"
  },
  {
   "attendee_id": "ATTENDEE-016",
@@ -305,7 +320,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Retail and e-commerce"
   ],
   "can_offer": "Data pipelines and analytics engineering",
-  "booking_url": "https://calendly.com/jamie_foster/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/jamie_foster/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550115"
  },
  {
   "attendee_id": "ATTENDEE-017",
@@ -323,7 +339,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Healthcare"
   ],
   "can_offer": "Building inclusive engineering teams",
-  "booking_url": "https://calendly.com/alex_martin/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/alex_martin/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550116"
  },
  {
   "attendee_id": "ATTENDEE-018",
@@ -341,7 +358,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "E-commerce"
   ],
   "can_offer": "Founder peer support and operating routines",
-  "booking_url": "https://calendly.com/sage_rivera/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/sage_rivera/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550117"
  },
  {
   "attendee_id": "ATTENDEE-019",
@@ -359,7 +377,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Developer tools"
   ],
   "can_offer": "How funds assess technical differentiation",
-  "booking_url": "https://calendly.com/blair_ross/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/blair_ross/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550118"
  },
  {
   "attendee_id": "ATTENDEE-020",
@@ -378,7 +397,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Retail and e-commerce"
   ],
   "can_offer": "Data stack options for early companies",
-  "booking_url": "https://calendly.com/robin_bell/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/robin_bell/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550119"
  },
  {
   "attendee_id": "ATTENDEE-021",
@@ -397,7 +417,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Healthcare"
   ],
   "can_offer": "Product design for technical tools",
-  "booking_url": "https://calendly.com/devon_turner/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/devon_turner/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550120"
  },
  {
   "attendee_id": "ATTENDEE-022",
@@ -415,7 +436,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "E-commerce"
   ],
   "can_offer": "Compensation bands and leveling basics",
-  "booking_url": "https://calendly.com/kendall_ali/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/kendall_ali/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550121"
  },
  {
   "attendee_id": "ATTENDEE-023",
@@ -433,7 +455,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Professional services"
   ],
   "can_offer": "Go-to-market experiments for B2B software",
-  "booking_url": "https://calendly.com/micah_clark/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/micah_clark/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550122"
  },
  {
   "attendee_id": "ATTENDEE-024",
@@ -451,7 +474,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Healthcare"
   ],
   "can_offer": "Fundraising process and round planning",
-  "booking_url": "https://calendly.com/shiloh_lopez/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/shiloh_lopez/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550123"
  },
  {
   "attendee_id": "ATTENDEE-025",
@@ -468,7 +492,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Professional services"
   ],
   "can_offer": "Technical recruiting workflow software",
-  "booking_url": "https://calendly.com/remy_young/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/remy_young/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550124"
  },
  {
   "attendee_id": "ATTENDEE-026",
@@ -488,7 +513,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Legal services"
   ],
   "can_offer": "LLM evaluation and retrieval systems",
-  "booking_url": "https://calendly.com/ari_price/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/ari_price/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550125"
  },
  {
   "attendee_id": "ATTENDEE-027",
@@ -506,7 +532,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Climate technology"
   ],
   "can_offer": "Hiring plans for seed-stage companies",
-  "booking_url": "https://calendly.com/sam_cruz/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/sam_cruz/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550126"
  },
  {
   "attendee_id": "ATTENDEE-028",
@@ -524,7 +551,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Telecommunications"
   ],
   "can_offer": "Pricing and packaging for developer tools",
-  "booking_url": "https://calendly.com/noel_adams/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/noel_adams/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550127"
  },
  {
   "attendee_id": "ATTENDEE-029",
@@ -541,7 +569,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Manufacturing"
   ],
   "can_offer": "Operator-investor perspective on go-to-market",
-  "booking_url": "https://calendly.com/ellis_scott/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/ellis_scott/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550128"
  },
  {
   "attendee_id": "ATTENDEE-030",
@@ -559,7 +588,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Telecommunications"
   ],
   "can_offer": "Customer support automation for SaaS",
-  "booking_url": "https://calendly.com/dakota_flores/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/dakota_flores/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550129"
  },
  {
   "attendee_id": "ATTENDEE-031",
@@ -578,7 +608,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Telecommunications"
   ],
   "can_offer": "Developer experience and API design",
-  "booking_url": "https://calendly.com/river_bailey/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/river_bailey/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550130"
  },
  {
   "attendee_id": "ATTENDEE-032",
@@ -596,7 +627,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Professional services"
   ],
   "can_offer": "Candidate experience and hiring operations",
-  "booking_url": "https://calendly.com/phoenix_ward/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/phoenix_ward/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550131"
  },
  {
   "attendee_id": "ATTENDEE-033",
@@ -614,7 +646,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Aerospace"
   ],
   "can_offer": "Partnerships with larger technology companies",
-  "booking_url": "https://calendly.com/lane_evans/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/lane_evans/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550132"
  },
  {
   "attendee_id": "ATTENDEE-034",
@@ -632,7 +665,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "E-commerce"
   ],
   "can_offer": "What makes an effective first pitch",
-  "booking_url": "https://calendly.com/marley_cooper/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/marley_cooper/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550133"
  },
  {
   "attendee_id": "ATTENDEE-035",
@@ -650,7 +684,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Logistics"
   ],
   "can_offer": "API uptime monitoring and alerting",
-  "booking_url": "https://calendly.com/frankie_howard/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/frankie_howard/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550134"
  },
  {
   "attendee_id": "ATTENDEE-036",
@@ -670,7 +705,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Media and entertainment"
   ],
   "can_offer": "Infrastructure cost and performance tuning",
-  "booking_url": "https://calendly.com/hayden_rogers/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/hayden_rogers/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550135"
  },
  {
   "attendee_id": "ATTENDEE-037",
@@ -688,7 +724,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Education"
   ],
   "can_offer": "Managing distributed engineering teams",
-  "booking_url": "https://calendly.com/bailey_baker/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/bailey_baker/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550136"
  },
  {
   "attendee_id": "ATTENDEE-038",
@@ -706,7 +743,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Climate technology"
   ],
   "can_offer": "Moving from prototype to production",
-  "booking_url": "https://calendly.com/jules_collins/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/jules_collins/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550137"
  },
  {
   "attendee_id": "ATTENDEE-039",
@@ -724,7 +762,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Financial services"
   ],
   "can_offer": "Early-stage market sizing feedback",
-  "booking_url": "https://calendly.com/tatum_gray/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/tatum_gray/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550138"
  },
  {
   "attendee_id": "ATTENDEE-040",
@@ -743,7 +782,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Financial services"
   ],
   "can_offer": "Identity tools for growing teams",
-  "booking_url": "https://calendly.com/arden_james/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/arden_james/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550139"
  },
  {
   "attendee_id": "ATTENDEE-041",
@@ -762,7 +802,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Aerospace"
   ],
   "can_offer": "Technical program planning for launches",
-  "booking_url": "https://calendly.com/cory_morris/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/cory_morris/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550140"
  },
  {
   "attendee_id": "ATTENDEE-042",
@@ -779,7 +820,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Media and entertainment"
   ],
   "can_offer": "Product and design team hiring",
-  "booking_url": "https://calendly.com/leslie_powell/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/leslie_powell/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550141"
  },
  {
   "attendee_id": "ATTENDEE-043",
@@ -797,7 +839,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Retail and e-commerce"
   ],
   "can_offer": "Customer success for technical products",
-  "booking_url": "https://calendly.com/lee_long/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/lee_long/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550142"
  },
  {
   "attendee_id": "ATTENDEE-044",
@@ -815,7 +858,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Education"
   ],
   "can_offer": "Angel investing and founder support",
-  "booking_url": "https://calendly.com/nico_perry/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/nico_perry/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550143"
  },
  {
   "attendee_id": "ATTENDEE-045",
@@ -833,7 +877,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Government"
   ],
   "can_offer": "No-code workflow automation options",
-  "booking_url": "https://calendly.com/milan_hughes/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/milan_hughes/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550144"
  },
  {
   "attendee_id": "ATTENDEE-046",
@@ -854,7 +899,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Logistics"
   ],
   "can_offer": "Scaling backend systems and on-call practices",
-  "booking_url": "https://calendly.com/reagan_brooks/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/reagan_brooks/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550145"
  },
  {
   "attendee_id": "ATTENDEE-047",
@@ -872,7 +918,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Aerospace"
   ],
   "can_offer": "Technical leadership career advice",
-  "booking_url": "https://calendly.com/shawn_kelly/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/shawn_kelly/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550146"
  },
  {
   "attendee_id": "ATTENDEE-048",
@@ -890,7 +937,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Food and beverage"
   ],
   "can_offer": "Bootstrapped growth and runway planning",
-  "booking_url": "https://calendly.com/terry_sanders/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/terry_sanders/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550147"
  },
  {
   "attendee_id": "ATTENDEE-049",
@@ -908,7 +956,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Developer tools"
   ],
   "can_offer": "Patterns in developer-focused companies",
-  "booking_url": "https://calendly.com/val_parker/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/val_parker/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550148"
  },
  {
   "attendee_id": "ATTENDEE-050",
@@ -926,7 +975,8 @@ cat > "$HOME/agent/lib/attendees.json" <<'ENCHANTE_DATA_EOF'
    "Legal services"
   ],
   "can_offer": "Evaluation tools for AI applications",
-  "booking_url": "https://calendly.com/winter_reyes/1-1-tech-insights-dummy-topic"
+  "booking_url": "https://calendly.com/winter_reyes/1-1-tech-insights-dummy-topic",
+  "phone": "+12025550149"
  }
 ]
 ENCHANTE_DATA_EOF
@@ -1046,7 +1096,7 @@ def card(a, extra=None):
     d = {
         "id": a["attendee_id"], "name": a["name"], "category": a["category"], "role_org": a["role_org"],
         "can_offer": a["can_offer"], "expertise": a["expertise"], "industries_domains": a["industries_domains"],
-        "booking_url": a["booking_url"],
+        "booking_url": a["booking_url"], "phone": a.get("phone"),
     }
     if extra:
         d.update(extra)
@@ -1078,6 +1128,17 @@ def cmd_person(args):
     return {"ok": True, "found": bool(partial), "results": [card(a) for a in partial[:5]],
             "note": None if partial else "No attendee with that name."}
 
+def cmd_textlink(args):
+    found = cmd_person(argparse.Namespace(name=args.name))
+    if not found["found"] or len(found["results"]) != 1:
+        return {"ok": False, "error": "Need exactly one attendee for that name.", "matches": [r["name"] for r in found["results"]]}
+    a = found["results"][0]
+    if not a.get("phone"):
+        return {"ok": False, "error": "No phone number on file for " + a["name"]}
+    from urllib.parse import quote
+    return {"ok": True, "name": a["name"], "phone": a["phone"],
+            "text_link": "sms:" + a["phone"] + "&body=" + quote(args.message, safe="")}
+
 def cmd_list(args):
     roster = load()
     rows = [a for a in roster if not args.category or a["category"].lower() == args.category.lower()]
@@ -1091,9 +1152,10 @@ def main():
     s = sub.add_parser("search"); s.add_argument("query"); s.add_argument("--category", choices=CATEGORIES); s.add_argument("--limit", type=int, default=3)
     pe = sub.add_parser("person"); pe.add_argument("name")
     l = sub.add_parser("list"); l.add_argument("--category", choices=CATEGORIES)
+    t = sub.add_parser("textlink"); t.add_argument("name"); t.add_argument("message")
     args = p.parse_args()
     try:
-        out = {"search": cmd_search, "person": cmd_person, "list": cmd_list}[args.cmd](args)
+        out = {"search": cmd_search, "person": cmd_person, "list": cmd_list, "textlink": cmd_textlink}[args.cmd](args)
     except Exception as e:
         out = {"ok": False, "error": str(e)}
     print(json.dumps(out, ensure_ascii=False, indent=1))
@@ -1102,4 +1164,4 @@ if __name__ == "__main__":
     main()
 ENCHANTE_CLI_EOF
 chmod +x "$HOME/agent/enchante.py"
-python3 "$HOME/agent/enchante.py" person "Lee Long" >/dev/null && echo "enchante installed"
+python3 "$HOME/agent/enchante.py" textlink "Lee Long" "hi" >/dev/null && echo "enchante installed"
