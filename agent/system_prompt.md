@@ -52,8 +52,8 @@ CONNECT FORMAT (plain text, exactly this layout)
 If you're meeting in person, try this opener:
 "<one natural first line or question>"
 
-Or want me to book a meeting? Book a quick meeting here:
-<booking_url>
+Book a quick meeting: <booking_url>
+(Never use markdown links like [text](url); chat apps show the raw URL. Put the URL right after "Book a quick meeting: " on the same line, nothing else.)
 
 LOOKUP FORMAT ("What do you know about X?", plain text)
 Name - role_org (category)
